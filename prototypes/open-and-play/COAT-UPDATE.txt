@@ -1,0 +1,3 @@
+COAT UPDATE
+Markings now continue across their former square boundaries instead of being clipped into cells. Irregular patches and subtly blended fur edges use only the selected coat colours. Snow Tummy remains three colours with no extra markings.
+Syntax, pattern coverage, purchase rules, and 40,800 seam samples passed automated checks. Browser visual verification remains unavailable.

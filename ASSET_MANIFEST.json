@@ -1,0 +1,135 @@
+[
+  {
+    "path": "assets/backgrounds/painted-shop.png",
+    "bytes": 3203844,
+    "sha256": "f3a0d883b10836721ecb6391d462d1ed7f596d7871d506564e2ba6ca9f13e008",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "assets/characters/perkin/long-waves.png",
+    "bytes": 1147311,
+    "sha256": "aaeb4bb24574b0d71182bf7cf92299878e56ca88330051ab9a5c9cb3a858483a",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "assets/characters/perkin/parts.png",
+    "bytes": 2330366,
+    "sha256": "a747db5aa37bf969807593ca21fcf9712b8a667d0c296cc027cee1c7a71771cc",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "assets/characters/perkin/room.png",
+    "bytes": 3204078,
+    "sha256": "346f0578b92edfaf4a60db44e73313e59a250e6617704b49574188d6e654002e",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "assets/characters/perkin/wardrobe-extra.png",
+    "bytes": 2521782,
+    "sha256": "e2096c1a0252ee6cad532224a283f06518e196f5bab1ebc31c4b1d3619785e4d",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "assets/characters/perkin/wardrobe.png",
+    "bytes": 2424116,
+    "sha256": "0f80ba1148e29ff0015fcf290a9d79ca04e53a254ca6cb33a97f111ddbf75956",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "assets/guinea_pigs/fur-atlas-painted.png",
+    "bytes": 2441675,
+    "sha256": "3cabbfc33c5c923b1f383761d6e4ea25a3dc5d4078a41620b234c13219b7117c",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "prototypes/guinea-pig/assets/fur-atlas-painted.png",
+    "bytes": 2441675,
+    "sha256": "3cabbfc33c5c923b1f383761d6e4ea25a3dc5d4078a41620b234c13219b7117c",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "prototypes/guinea-pig/assets/painted-shop.png",
+    "bytes": 3203844,
+    "sha256": "f3a0d883b10836721ecb6391d462d1ed7f596d7871d506564e2ba6ca9f13e008",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "prototypes/perkin/dist/assets/long-waves.png",
+    "bytes": 1147311,
+    "sha256": "aaeb4bb24574b0d71182bf7cf92299878e56ca88330051ab9a5c9cb3a858483a",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "prototypes/perkin/dist/assets/parts.png",
+    "bytes": 2330366,
+    "sha256": "a747db5aa37bf969807593ca21fcf9712b8a667d0c296cc027cee1c7a71771cc",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "prototypes/perkin/dist/assets/room.png",
+    "bytes": 3204078,
+    "sha256": "346f0578b92edfaf4a60db44e73313e59a250e6617704b49574188d6e654002e",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "prototypes/perkin/dist/assets/wardrobe-extra.png",
+    "bytes": 2521782,
+    "sha256": "e2096c1a0252ee6cad532224a283f06518e196f5bab1ebc31c4b1d3619785e4d",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "prototypes/perkin/dist/assets/wardrobe.png",
+    "bytes": 2424116,
+    "sha256": "0f80ba1148e29ff0015fcf290a9d79ca04e53a254ca6cb33a97f111ddbf75956",
+    "status": "current prototype artwork; production visual review required",
+    "source": "Artwork developed in the Work creator chat"
+  },
+  {
+    "path": "references/creator/approved_mint_turquoise_reference.webp",
+    "bytes": 260724,
+    "sha256": "894cb14bf3b3042225ab29a693bbd6037c4d93bcc425c44558bcd27a2b59fe14",
+    "status": "reference only",
+    "source": "User-supplied creator reference ZIP"
+  },
+  {
+    "path": "references/creator/colour_palette.png",
+    "bytes": 3985763,
+    "sha256": "7ba4f4509c63620a791924160d06a8039e52d9c745ee08c21cedefac56df446e",
+    "status": "reference only",
+    "source": "User-supplied creator reference ZIP"
+  },
+  {
+    "path": "references/creator/menu_mockup.png",
+    "bytes": 3153466,
+    "sha256": "6c18bce11f27289b10faeebc12ea46bde3ed211e9335678c3dd665f0e9fc879b",
+    "status": "reference only",
+    "source": "User-supplied creator reference ZIP"
+  },
+  {
+    "path": "references/creator/realistic_still_preview.png",
+    "bytes": 3031690,
+    "sha256": "91eb4e1a29bf4309259f0b78296a6fd3ac084dbef725db21320a9f0ff46949dd",
+    "status": "reference only",
+    "source": "User-supplied creator reference ZIP"
+  },
+  {
+    "path": "archive/superseded/fur-atlas-grey.png",
+    "bytes": 2139814,
+    "sha256": "077cdd9c157145ad39f95dcc84cac4c1e18cb57e5068ca2f081ec93c47b0b81e",
+    "status": "superseded",
+    "source": "Artwork developed in the Work creator chat"
+  }
+]

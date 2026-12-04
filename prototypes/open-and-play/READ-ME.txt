@@ -1,0 +1,6 @@
+Extract the entire ZIP, then double-click OPEN-ME.html. Choose either creator.
+No Node.js, server, installation or internet connection is needed. You can also open either creator HTML file directly.
+
+These are interactive creators, with all scripts and painted artwork embedded. The guinea pig creator uses still artwork; full animal animations are not included. Snow Tummy uses three colours with no extra markings.
+
+Saving depends on your browser allowing local storage for local files. Use the same browser and keep the extracted files in the same place to retain local saves. Previous hosted-game saves do not transfer automatically.

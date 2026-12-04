@@ -1,0 +1,6 @@
+PAINTED EDITION
+The guinea pig maker now includes a new painted conservatory/shop, warm wooden controls, dimensional lighting and a new detailed fur atlas. Perkin maker is included unchanged.
+Artwork was generated with the built-in image tool. Saved source assets: guinea-pig-preview/assets/painted-shop.png and guinea-pig-preview/assets/fur-atlas-painted.png.
+Background prompt: detailed hand-painted storybook pet-shop conservatory matching the Perkin room, carved oak, flowering vines, warm sun, open central counter and green cushion, no animals or text.
+Fur prompt: improve the existing 3-by-3 nine-style atlas into realistic storybook guinea pigs, preserve facing-right poses and style order, grey recolourable detailed fur, natural anatomy, pink skin, glossy eyes and transparent background.
+Checks: embedded script syntax and pattern/purchase logic passed. Live visual verification remains unavailable because the in-app browser blocked the local preview address. Animal animations are not included.
