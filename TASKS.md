@@ -1,12 +1,11 @@
-# Remaining work
+# Ordered development plan
 
-- [ ] Recover any earlier GuineaPig Land maps, rooms, items, UI and animations from original attachments. Do not substitute Fellwell packs.
-- [ ] Visually review all nine fur silhouettes, colour coverage, eye masks, natural coat boundaries and every Perkin cuff at extreme sizes.
-- [ ] Verify offline creator controls and local-save behaviour across browsers.
-- [ ] Port creator data, raster layers and masks into Godot while preserving browser prototypes.
-- [ ] Implement world/room navigation and durable game save data.
-- [ ] Create or recover the five animation states for each fur style, aligned masks, food and brush assets.
-- [ ] Implement actual care requests, feeding/grooming interactions, economy and pet-shop purchase flow.
-- [ ] Confirm complete locations/progression design with the user.
-- [ ] Add audio, accessibility, performance checks, standalone builds and playtests.
-- [ ] Audit provenance/rights and prepare Steam release assets and integration.
+1. **Establish creator parity in Godot.** Recover any original GuineaPig Land assets still available and record their provenance. Use the browser creators as the comparison builds. Port the existing painted layouts, Perkin layers and guinea pig coat rendering incrementally. Compare all nine silhouettes and 14 patterns, check selected-colour coverage and anatomy, and review cuffs, neck and Long waves at extreme sizes. Keep both browser editions available throughout.
+2. **Build onboarding and persistent state.** Save the designed and named Perkin, three named random starters and zero starting coins. Give each pig a stable identity, preferences, happiness, location and active demand. Save inventory, completed demand state and balance together so reloads preserve progress and rewards are granted once.
+3. **Build a playable carrot route.** Connect the guinea pig room and garden, using the existing painted cottage scenery where it fits. Implement player-guided movement, collisions, doors, interaction range and vegetable-patch harvesting. Deliver the carrot to the requesting pig, update happiness and award one half-coin unit. Verify the full loop with a starter, including saving and resuming before and after delivery. Rig and visually validate a Perkin walk cycle on this route across outfits and size extremes.
+4. **Expand care and room movement.** Add park and garden gathering, reusable brush pickup and grooming effects, and carry-and-place interactions for the guinea pig room cushions and throne room throne. Add preference-weighted requests and regular feeding. Let loose pigs wander and occasionally cross interior doors. Test that carrying, putting down and crossing doors preserve each pig’s identity and location.
+5. **Connect the pet shop and collection.** Add a walk-up wire-mesh cage interaction that opens the Godot creator. A confirmed purchase spends 20 units and creates one pig to carry home. Verify preview and cancel are free, insufficient funds and a 50-pig collection block purchase, the last eligible purchase reaches exactly 50, and save failures or repeated confirmation cannot duplicate a charge or pig.
+6. **Complete production animation and presentation.** Prove the guinea pig animation and mask pipeline on one fur style during the care slice, then extend walking, resting, eating, sleeping and popcorning across all nine. Validate recolouring and stable markings in motion. Finish painted locations, inventory and happiness UI, audio and accessibility. Playtest request pacing, wayfinding and performance with a full collection.
+7. **Prepare standalone builds and Steam release materials.** Test installation, input and save compatibility on target platforms once selected. Audit artwork and audio provenance and distribution rights, prepare store artwork and screenshots, and validate the export and Steam release pipeline under Stellax Games.
+
+Exact room layouts, door routes, request cadence and happiness tuning remain open for playtesting. Begin with the house-to-garden carrot route so movement, care, rewards and saves can be tested together before building the full world.

@@ -14,3 +14,13 @@ SHA-256 hashes, byte sizes, provenance and status for every raster file are in A
 Original brief is references/original-creator-brief.md. Its Snow Tummy expansion is superseded by the user: exactly three colours, no extra markings. Reference charts contain unapproved names/options; follow GAME_DESIGN.md.
 
 Missing: complete world maps, additional rooms/locations, production animation families and aligned per-frame masks, separate food/brush assets, audio, standalone game UI assets and Steam artwork. None were invented or silently replaced. Fellwell assets explicitly excluded.
+
+## Asset gaps for the standalone game
+
+| Needed for | Missing or requiring production work |
+|---|---|
+| World navigation | Connected playable house, guinea pig room, throne room, garden, park and pet shop layouts. Painted room and location layers, doors, paths, walkable areas, occluders and collision geometry. The recovered cottage and shop paintings are available as scenery. |
+| Care and shop | Vegetable patch and harvest points, separate carrot, grass, dandelion leaf and brush art, brush table, cushions, throne and wire-mesh cages. Inventory icons and grooming colours that drift to the ground. |
+| Perkin motion | Layered walk cycle with pivots and any additional limb or directional art needed to animate the existing wardrobe and proportions. Carry and brush poses for care interactions. |
+| Guinea pig motion | Five production animation states for each of nine fur styles. Aligned fur masks, stable markings and pivots, separate eyes, skin and paws, and held and placed poses. The painted fur atlas supplies stills. |
+| Game and release | Standalone demand prompts, inventory, happiness and collection displays, plus sound, music and Steam artwork. Preserve the existing creator interfaces in the Godot port. |
